@@ -1,4 +1,4 @@
-# スキン作成
+# 2.スキン作成
 ## make_BACalendarのダウンロード
 1. ダウンロード先  
 https://github.com/hatotank/make_BACalendar
@@ -37,7 +37,7 @@ https://github.com/hatotank/make_BACalendar
 「exit」  
 ![Skin_Creation_10](https://github.com/hatotank/make_BACalendar/assets/34410544/9bac4c6c-1304-41fe-a4ad-7b99490834f3)
 
-**環境設定へ**
+**[3.環境設定へ](https://github.com/hatotank/make_BACalendar/wiki/Skin_Settings)**
 
 ---
 
