@@ -1,4 +1,4 @@
-# スキン設定
+# 3.スキン設定
 
 1. エクスプローラーにて「C:\Program Files\Rainlendar2\skins」フォルダを開く  
 ![Skin_Settings_01](https://github.com/hatotank/make_BACalendar/assets/34410544/2841787b-1153-42b5-9beb-53d34cb4f454)
@@ -89,4 +89,4 @@
 1. 補足：「calendar_jp」と「calendar_global」の違いは土曜日が赤か青かの違いです  
 ![Skin_Settings_31](https://github.com/hatotank/make_BACalendar/assets/34410544/9e8d532b-20b9-49e7-893b-d592b8993909)
 
-以上
+**以上**
