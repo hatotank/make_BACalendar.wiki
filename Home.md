@@ -2,11 +2,11 @@
 
 大きく分けて３手順です。  
 **※使用している環境により手順通りとはならない場合があります。**
-1. 環境準備
+1. [環境準備](https://github.com/hatotank/make_BACalendar/wiki/Environmental_Preparation)
 (フォントの追加、Rainlendarのダウンロード、インストール)
-1. スキン作成
+1. [スキン作成](https://github.com/hatotank/make_BACalendar/wiki/Skin_Creation)
 (make_BACalendarのダウンロード、コマンド実行)
-1. 環境設定
+1. [スキン設定](https://github.com/hatotank/make_BACalendar/wiki/Skin_Settings)
 (誕生日データ等読み込み、Rainlendarの設定、補足説明)
 
 ご自由に改造してください。
