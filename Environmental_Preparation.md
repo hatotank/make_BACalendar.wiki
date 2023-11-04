@@ -33,4 +33,4 @@
 1. 「Finish」ボタンで終了  
 ![Environmental_Preparation_13](https://github.com/hatotank/make_BACalendar/assets/34410544/d00e97ba-06a8-4f7b-924a-7f359300de56)
 
-**スキン作成へ**
+**[スキン作成へ](https://github.com/hatotank/make_BACalendar/wiki/Skin_Creation)**
