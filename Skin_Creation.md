@@ -37,7 +37,7 @@ https://github.com/hatotank/make_BACalendar
 「exit」  
 ![Skin_Creation_10](https://github.com/hatotank/make_BACalendar/assets/34410544/9bac4c6c-1304-41fe-a4ad-7b99490834f3)
 
-**[3.環境設定へ](https://github.com/hatotank/make_BACalendar/wiki/Skin_Settings)**
+**[3.スキン設定へ](https://github.com/hatotank/make_BACalendar/wiki/Skin_Settings)**
 
 ---
 
